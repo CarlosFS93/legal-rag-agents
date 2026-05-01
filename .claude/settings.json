@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(rm modelo-completo.ipynb)",
+      "Bash(grep -rn \"6TZDD5\\\\|api_key.*=.*['\\\\\"][A-Za-z0-9]\\\\{20,\\\\}\" --include=\"*.py\" --include=\"*.ipynb\" --include=\"*.md\" .)",
+      "Bash(mkdir -p src data notebooks)",
+      "Bash(mv classifier.py app_streamlit.py build_embeddings.py src/)",
+      "Bash(mv descripcion-tramites.xlsx data/procedures_catalog.xlsx)",
+      "Bash(mv embeddings_catalogo.npy data/catalog_embeddings.npy)",
+      "Bash(mv walkthrough.ipynb notebooks/)"
+    ]
+  }
+}
